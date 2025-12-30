@@ -1,0 +1,7 @@
+{
+  "name": "Radha Krishna Enterprise - Industrial Electrical Solutions",
+  "description": "A comprehensive corporate website for M/s Radha Krishna Enterprise, specializing in Electrical & Instrumentation turnkey solutions, PCC/MCC panel manufacturing, and power factor improvement.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
